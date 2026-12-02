@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | FileSuit</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html">FileSuit</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Convert</a></li>
+        <li><a href="compress.html">Compress</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <h1>Contact us</h1>
+      <p>Found a problem, have a question, or want a feature? Tell us.</p>
+    </section>
+
+    <section>
+      <h2>Email</h2>
+      <p><a id="email-link" href="#">Loading...</a></p>
+      <p class="fine">If you report a problem, please tell us which browser and device you used and what happened.</p>
+    </section>
+
+    <section>
+      <h2>Send a message</h2>
+      <!-- TODO: replace the address below with your group's real email. It is the only place to change. -->
+      <form id="contact-form" class="form" data-email="filesuit.team@example.com">
+        <div>
+          <label for="topic">Topic</label>
+          <select id="topic">
+            <option>Question</option>
+            <option>Problem report</option>
+            <option>Feature suggestion</option>
+          </select>
+        </div>
+        <div>
+          <label for="name">Your name (optional)</label>
+          <input id="name" type="text" autocomplete="name">
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" required></textarea>
+        </div>
+        <div>
+          <button class="btn" type="submit">Write email</button>
+        </div>
+        <p class="fine">This opens your own email app with the message filled in. FileSuit does not store what you write.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Your photos are processed in your browser and are never uploaded. Built for the Applications of ICT semester project, NUST SEECS.</p>
+  </footer>
+
+  <script src="js/contact.js"></script>
+</body>
+</html>
