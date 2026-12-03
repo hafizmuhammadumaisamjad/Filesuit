@@ -1,68 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact | FileSuit</title>
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header class="top">
-    <a class="brand" href="index.html">FileSuit</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="index.html">Convert</a></li>
-        <li><a href="compress.html">Compress</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>File Suit - Free Image Converterat</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="assets/favicon.webp" type="image/webp" />
+  </head>
+  <body data-mode="convert">
+    <!-- Header Starts From Here -->
+    <header class="headerMain">
+      <div class="headerSec1">
+        <a href="index.html"
+          ><img class="logo" src="assets/Logo.webp" alt="Logo"
+        /></a>
+      </div>
+      <div class="headerSec2">
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="index.html" aria-current="page">Convert</a></li>
+            <li><a href="compress.html">Compress</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a class="active" href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="headerSec3">
+        <a href="contact.html">
+          <button class="help-btn" type="button">Contact Us</button>
+        </a>
+      </div>
+    </header>
+    <!-- Header Ends Here -->
+    <main class="page">
+      <section class="intro">
+        <h1>Contact us</h1>
+        <p>Found a problem, have a question, or want a feature? Tell us.</p>
+      </section>
 
-  <main class="page">
-    <section class="intro">
-      <h1>Contact us</h1>
-      <p>Found a problem, have a question, or want a feature? Tell us.</p>
-    </section>
+      <section>
+        <h2>Email</h2>
+        <p><a id="email-link" href="#">Loading...</a></p>
+        <p class="fine">
+          If you report a problem, please tell us which browser and device you
+          used and what happened.
+        </p>
+      </section>
 
-    <section>
-      <h2>Email</h2>
-      <p><a id="email-link" href="#">Loading...</a></p>
-      <p class="fine">If you report a problem, please tell us which browser and device you used and what happened.</p>
-    </section>
+      <section>
+        <h2>Send a message</h2>
+        <!-- TODO: replace the address below with your group's real email. It is the only place to change. -->
+        <form
+          id="contact-form"
+          class="form"
+          data-email="filesuit.team@example.com"
+        >
+          <div>
+            <label for="topic">Topic</label>
+            <select id="topic">
+              <option>Question</option>
+              <option>Problem report</option>
+              <option>Feature suggestion</option>
+            </select>
+          </div>
+          <div>
+            <label for="name">Your name (optional)</label>
+            <input id="name" type="text" autocomplete="name" />
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" required></textarea>
+          </div>
+          <div>
+            <button class="btn" type="submit">Write email</button>
+          </div>
+          <p class="fine">
+            This opens your own email app with the message filled in. FileSuit
+            does not store what you write.
+          </p>
+        </form>
+      </section>
+    </main>
 
-    <section>
-      <h2>Send a message</h2>
-      <!-- TODO: replace the address below with your group's real email. It is the only place to change. -->
-      <form id="contact-form" class="form" data-email="filesuit.team@example.com">
-        <div>
-          <label for="topic">Topic</label>
-          <select id="topic">
-            <option>Question</option>
-            <option>Problem report</option>
-            <option>Feature suggestion</option>
-          </select>
+    <!-- Footer Starts Here -->
+    <footer class="footerParent">
+      <div class="footerMain">
+        <div class="footerSec1">
+          <img src="assets/Logo.webp" class="footerLogo" alt="Logo" />
+          <p>
+            Your photos are processed in your browser and are never
+            uploaded.Built for ICT semester project, NUST SEECS.
+          </p>
         </div>
-        <div>
-          <label for="name">Your name (optional)</label>
-          <input id="name" type="text" autocomplete="name">
+        <div class="footerSec2">
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookies Policy</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
         </div>
-        <div>
-          <label for="message">Message</label>
-          <textarea id="message" required></textarea>
+        <div class="footerSec3">
+          <h2>Our Features</h2>
+          <ul>
+            <li><a href="#">File Conversion</a></li>
+            <li><a href="#">Image Compression</a></li>
+            <li><a href="#">Image Conversion</a></li>
+          </ul>
         </div>
-        <div>
-          <button class="btn" type="submit">Write email</button>
-        </div>
-        <p class="fine">This opens your own email app with the message filled in. FileSuit does not store what you write.</p>
-      </form>
-    </section>
-  </main>
+      </div>
+      <div class="copyright">
+        <p>
+          Copyright © 2026 Filesuit. Licensed under the Apache License, Version
+          2.0
+        </p>
+      </div>
+    </footer>
 
-  <footer>
-    <p>Your photos are processed in your browser and are never uploaded. Built for the Applications of ICT semester project, NUST SEECS.</p>
-  </footer>
+    <!-- Footer Ends Here -->
 
-  <script src="js/contact.js"></script>
-</body>
+    <script src="js/contact.js"></script>
+  </body>
 </html>

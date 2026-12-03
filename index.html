@@ -1,77 +1,138 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Convert image format | FileSuit</title>
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body data-mode="convert">
-  <header class="top">
-    <a class="brand" href="index.html">FileSuit</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="index.html" aria-current="page">Convert</a></li>
-        <li><a href="compress.html">Compress</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>File Suit - Free Image Converterat</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="assets/favicon.webp" type="image/webp" />
+  </head>
+  <body data-mode="convert">
+    <!-- Header Starts From Here -->
+    <header class="headerMain">
+      <div class="headerSec1">
+        <a href="index.html"
+          ><img class="logo" src="assets/Logo.webp" alt="Logo"
+        /></a>
+      </div>
+      <div class="headerSec2">
+        <nav aria-label="Main">
+          <ul>
+            <li>
+              <a class="active" href="index.html" aria-current="page"
+                >Convert</a
+              >
+            </li>
+            <li><a href="compress.html">Compress</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="headerSec3">
+        <a href="contact.html">
+          <button class="help-btn" type="button">Contact Us</button>
+        </a>
+      </div>
+    </header>
+    <!-- Header Ends Here -->
 
-  <main>
-    <section class="intro">
-      <h1>Convert image format</h1>
-      <p>Change photos to JPG, PNG, or WebP. Free, no watermark, and your photos never leave this device. To make a file smaller, use <a href="compress.html">Compress</a>.</p>
-    </section>
+    <main>
+      <section class="intro">
+        <h1>Convert image format</h1>
+        <p>
+          Change photos to JPG, PNG, or WebP. Free, no watermark, and your
+          photos never leave this device. To make a file smaller, use
+          <a href="compress.html">Compress</a>.
+        </p>
+      </section>
 
-    <section id="drop" class="drop" tabindex="0" aria-label="Add photos">
-      <p class="drop-title">Drop photos here</p>
-      <label class="btn" for="file">Choose photos</label>
-      <input id="file" type="file" accept="image/*" multiple hidden>
-    </section>
+      <section id="drop" class="drop" tabindex="0" aria-label="Add photos">
+        <p class="drop-title">Drop photos here</p>
+        <label class="btn" for="file">Choose photos</label>
+        <input id="file" type="file" accept="image/*" multiple hidden />
+      </section>
 
-    <section class="added" aria-labelledby="added-title">
-      <h2 id="added-title">Photos added</h2>
-      <p id="status"></p>
-      <ul id="list"></ul>
-      <button id="clear" class="btn secondary small" type="button" hidden>Clear all</button>
-    </section>
+      <section class="added" aria-labelledby="added-title">
+        <h2 id="added-title">Photos added</h2>
+        <p id="status"></p>
+        <ul id="list"></ul>
+        <button id="clear" class="btn secondary small" type="button" hidden>
+          Clear all
+        </button>
+      </section>
 
-    <section class="settings" aria-labelledby="settings-title">
-      <h2 id="settings-title">Settings</h2>
-      <div class="controls">
-        <div class="field">
-          <label for="format">Save as</label>
-          <select id="format">
-            <option value="jpg">JPG</option>
-            <option value="png">PNG</option>
-            <option value="webp">WebP</option>
-          </select>
+      <section class="settings" aria-labelledby="settings-title">
+        <h2 id="settings-title">Settings</h2>
+        <div class="controls">
+          <div class="field">
+            <label for="format">Save as</label>
+            <select id="format">
+              <option value="jpg">JPG</option>
+              <option value="png">PNG</option>
+              <option value="webp">WebP</option>
+            </select>
+          </div>
+        </div>
+        <div class="actions">
+          <button id="convert" class="btn" type="button" disabled>
+            Convert
+          </button>
+          <button id="zip" class="btn secondary" type="button" hidden>
+            Download all as ZIP
+          </button>
+        </div>
+      </section>
+
+      <section aria-labelledby="results-title">
+        <h2 id="results-title">Results</h2>
+        <div id="results" class="results" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <!-- Footer Starts Here -->
+    <footer class="footerParent">
+      <div class="footerMain">
+        <div class="footerSec1">
+          <img src="assets/Logo.webp" class="footerLogo" alt="Logo" />
+          <p>
+            Your photos are processed in your browser and are never
+            uploaded.Built for ICT semester project, NUST SEECS.
+          </p>
+        </div>
+        <div class="footerSec2">
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookies Policy</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footerSec3">
+          <h2>Our Features</h2>
+          <ul>
+            <li><a href="#">File Conversion</a></li>
+            <li><a href="#">Image Compression</a></li>
+            <li><a href="#">Image Conversion</a></li>
+          </ul>
         </div>
       </div>
-      <div class="actions">
-        <button id="convert" class="btn" type="button" disabled>Convert</button>
-        <button id="zip" class="btn secondary" type="button" hidden>Download all as ZIP</button>
+      <div class="copyright">
+        <p>
+          Copyright © 2026 Filesuit. Licensed under the Apache License, Version
+          2.0
+        </p>
       </div>
-    </section>
+    </footer>
 
-    <section aria-labelledby="results-title">
-      <h2 id="results-title">Results</h2>
-      <div id="results" class="results" aria-live="polite"></div>
-    </section>
-  </main>
+    <!-- Footer Ends Here -->
 
-  <footer>
-    <p>Your photos are processed in your browser and are never uploaded. Built for the Applications of ICT semester project, NUST SEECS. ZIP files are made with JSZip (MIT or GPLv3 license).</p>
-  </footer>
-
-  <script src="lib/jszip.min.js"></script>
-  <script src="js/input.js"></script>
-  <script src="js/compress.js"></script>
-  <script src="js/convert.js"></script>
-  <script src="js/output.js"></script>
-  <script src="js/ui.js"></script>
-  <script src="js/main.js"></script>
-</body>
+    <script src="lib/jszip.min.js"></script>
+    <script src="js/input.js"></script>
+    <script src="js/compress.js"></script>
+    <script src="js/convert.js"></script>
+    <script src="js/output.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+  </body>
 </html>
