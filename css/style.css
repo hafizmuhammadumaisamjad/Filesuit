@@ -589,7 +589,7 @@ table.team td {
 }
 .copyright{
   background-color: #240046;
-  padding: 7px 50px;
+  padding: 10px 50px;
   margin: 0;
   border: solid (var(--header-bg));
   border-width: 0.5px 0px 0px 0px ;
@@ -599,6 +599,8 @@ table.team td {
   text-align: center;
   color: #fff;
   font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 1px;
 }
 /* Tablets and phones */
 @media (max-width: 48rem) {
