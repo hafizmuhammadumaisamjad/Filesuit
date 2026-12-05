@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>File Suit - Free Image Converterat</title>
+    <title>File Suit - About Us</title>
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/about.css" />
     <link rel="icon" href="assets/favicon.webp" type="image/webp" />
   </head>
   <body data-mode="convert">
@@ -18,7 +19,7 @@
       <div class="headerSec2">
         <nav aria-label="Main">
           <ul>
-            <li><a href="index.html" aria-current="page">Convert</a></li>
+            <li><a href="index.html">Convert</a></li>
             <li><a href="compress.html">Compress</a></li>
             <li><a class="active" href="about.html">About Us</a></li>
             <li><a href="contact.html">Contact Us</a></li>
@@ -32,109 +33,285 @@
       </div>
     </header>
     <!-- Header Ends Here -->
+
     <main class="page">
-      <section class="intro">
-        <h1>About FileSuit</h1>
-        <p>
-          FileSuit is a free tool for changing the format of photos and making
-          them smaller.
-        </p>
+      <!-- About Hero Section -->
+      <section class="aboutHero">
+        <div class="aboutHeroContent">
+          <span class="aboutBubble">About Us</span>
+          <h1>About FileSuit</h1>
+          <p class="about-subtitle">
+            Built for ICT 1st Semester Project at NUST SEECS — It is free,
+            private, client-side image converter and compressor.
+          </p>
+        </div>
       </section>
 
-      <section>
-        <h2>Why we built it</h2>
-        <p>
-          Many online converters add a watermark, ask for payment after the work
-          is done, or limit how many files you can use. Many also upload your
-          photos to a server you know nothing about. FileSuit is for people who
-          just need a photo in the right format or size, such as students
-          filling in admission forms, office staff, and small shop owners,
-          without any of that.
-        </p>
+      <!-- About Content Section -->
+      <section class="aboutContent">
+        <div class="aboutSection">
+          <h2 class="aboutSectionTitle">Why we built it</h2>
+          <p class="aboutSectionText">
+            Many online converters add a watermark, ask for payment after the
+            work is done, or limit how many files you can use. Many also upload
+            your photos to a server you know nothing about. FileSuit is for
+            people who just need a photo in the right format or size, such as
+            students filling in admission forms, office staff, and small shop
+            owners, without any of that.
+          </p>
+        </div>
+
+        <div class="aboutSection">
+          <h2 class="aboutSectionTitle">What it does</h2>
+          <ul class="aboutFeatureList">
+            <li><strong>Convert</strong> photos between JPG, PNG, and WebP.</li>
+            <li>
+              <strong>Compress</strong> photos by lowering quality or reducing
+              their size in pixels.
+            </li>
+            <li>
+              Handle many photos at once and download them together as a ZIP
+              file.
+            </li>
+          </ul>
+        </div>
+
+        <div class="aboutSection">
+          <h2 class="aboutSectionTitle">Your photos stay with you</h2>
+          <p class="aboutSectionText">
+            All the work happens inside your web browser. Your photos are not
+            uploaded to any server, and FileSuit does not keep copies of them.
+          </p>
+        </div>
+
+        <div class="aboutSection">
+          <h2 class="aboutSectionTitle">How it works</h2>
+          <p class="aboutSectionText">FileSuit is built entirely with HTML, CSS, and JavaScript. When you select a photo, the browser reads it using the <strong>File API</strong> and draws it onto an HTML5  <strong>&lt;canvas&gt;</strong> element. The canvas is then re-encoded in your chosen format (JPG, PNG, or WebP) using the  browser's native <code>canvas.toBlob()</code> method, which lets you  control quality and output dimensions. For batch downloads, FileSuit  uses the <strong>JSZip library</strong> to bundle multiple converted images into a single ZIP archive — all without sending any data to a server. Because every step runs locally in your browser, your images never leave your device and remain completely private.
+          </p>
+        </div>
+
+        <div class="aboutSection">
+          <h2 class="aboutSectionTitle">Limits</h2>
+          <ul class="aboutFeatureList">
+            <li>
+              FileSuit can save JPG, PNG, and WebP. Other formats, such as HEIC
+              from iPhones, are not supported yet.
+            </li>
+            <li>
+              Some browsers cannot create WebP. If that happens, FileSuit tells
+              you and saves a PNG instead.
+            </li>
+            <li>
+              Lower quality means a smaller file but a less sharp photo. Always
+              keep your original.
+            </li>
+            <li>Only convert photos you have the right to use.</li>
+          </ul>
+        </div>
+      </section>
+      <!-- Trust / Features Section -->
+      <section class="aboutTrust">
+        <h3 class="aboutTrustTitle"> What was our inspiration!</h3>
+        <div class="aboutTrustInner">
+          <div class="aboutTrustItem">
+            <div class="aboutTrustIcon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <div class="aboutTrustText">
+              <strong>Private & Secure</strong>
+              <p>
+                All processing happens in your browser. Nothing is uploaded.
+              </p>
+            </div>
+          </div>
+          <div class="aboutTrustItem">
+            <div class="aboutTrustIcon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <div class="aboutTrustText">
+              <strong>100% Free</strong>
+              <p>No watermarks, no payments, no hidden limits.</p>
+            </div>
+          </div>
+          <div class="aboutTrustItem">
+            <div class="aboutTrustIcon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                ></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div class="aboutTrustText">
+              <strong>Fast & Simple</strong>
+              <p>Convert and compress photos in seconds.</p>
+            </div>
+          </div>
+          <div class="aboutTrustItem">
+            <div class="aboutTrustIcon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="8.5" cy="7" r="4.25"></circle>
+                <line x1="18" y1="8" x2="23" y2="13"></line>
+                <line x1="23" y1="8" x2="18" y2="13"></line>
+              </svg>
+            </div>
+            <div class="aboutTrustText">
+              <strong>Student Built</strong>
+              <p>NUST SEECS BSCS 16 ICT 1st Semester Project.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Team Section -->
+      <section class="aboutTeam">
+        <div class="aboutTeamInner">
+          <h2 class="aboutSectionTitle">The team</h2>
+          <p class="aboutSectionText">
+            FileSuit is a semester project for Applications of ICT, BSCS 16,
+            NUST SEECS.
+          </p>
+          <div class="teamGrid">
+            <div class="teamMember">
+              <div class="teamMemberAvatar">UA</div>
+              <div class="teamMemberInfo">
+                <h3>Hafiz Muhammad Umais Amjad</h3>
+                <p>Full Stack Developer</p>
+              </div>
+            </div>
+            <div class="teamMember">
+              <div class="teamMemberAvatar">SO</div>
+              <div class="teamMemberInfo">
+                <h3>Shahan Omar</h3>
+                <p>HTML Developer</p>
+              </div>
+            </div>
+            <div class="teamMember">
+              <div class="teamMemberAvatar">HK</div>
+              <div class="teamMemberInfo">
+                <h3>Hamza Khan</h3>
+                <p>CSS Developer</p>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section>
-        <h2>What it does</h2>
-        <ul>
-          <li>
-            <a href="index.html">Convert</a> photos between JPG, PNG, and WebP.
-          </li>
-          <li>
-            <a href="compress.html">Compress</a> photos by lowering quality or
-            reducing their size in pixels.
-          </li>
-          <li>
-            Handle many photos at once and download them together as a ZIP file.
-          </li>
-        </ul>
-      </section>
+      <!-- How to Use Section -->
+      <section class="aboutContent">
+        <div class="aboutSection">
+          <h2 class="aboutSectionTitle"><center>How to Use FileSuit</center></h2>
+          <p class="aboutSectionText">
+            Follow these steps to convert or compress your photos:
+          </p>
+        </div>
 
-      <section>
-        <h2>Your photos stay with you</h2>
-        <p>
-          All the work happens inside your web browser. Your photos are not
-          uploaded to any server, and FileSuit does not keep copies of them.
-        </p>
-      </section>
+        <div class="aboutSection">
+          <h3 class="aboutSectionTitle">Step 1: Add Photos</h2>
+          <p class="aboutSectionText">
+            Go to the <a href="index.html">Convert</a> page. Click the "Select
+            photos" button or drag and drop images into the drop zone. You can
+            select multiple photos at once (up to 25 MB each).
+          </p>
+        </div>
 
-      <section>
-        <h2>How it works</h2>
-        <p>
-          FileSuit is built with HTML, CSS, and JavaScript. It uses the
-          browser's Canvas feature to redraw each photo in the format and
-          quality you choose, and the JSZip library (MIT or GPLv3 license) to
-          bundle files into a ZIP.
-        </p>
-      </section>
+        <div class="aboutSection">
+          <h3 class="aboutSectionTitle">Step 2: Choose Format (Convert Page)</h2>
+          <p class="aboutSectionText">
+            Use the "Save as" dropdown to select your output format:
+            <ul class="aboutFeatureList">
+              <li><strong>JPG:</strong> Best for photographs and smaller file sizes</li>
+              <li><strong>PNG:</strong> Best for graphics with transparency</li>
+              <li><strong>WebP:</strong> Modern format with good compression</li>
+            </ul>
+          </p>
+        </div>
 
-      <section>
-        <h2>Limits</h2>
-        <ul>
-          <li>
-            FileSuit can save JPG, PNG, and WebP. Other formats, such as HEIC
-            from iPhones, are not supported yet.
-          </li>
-          <li>
-            Some browsers cannot create WebP. If that happens, FileSuit tells
-            you and saves a PNG instead.
-          </li>
-          <li>
-            Lower quality means a smaller file but a less sharp photo. Always
-            keep your original.
-          </li>
-          <li>Only convert photos you have the right to use.</li>
-        </ul>
-      </section>
+        <div class="aboutSection">
+          <h3 class="aboutSectionTitle">Step 3: Compress (Optional)</h2>
+          <p class="aboutSectionText">
+            Go to the <a href="compress.html">Compress</a> page if you want to
+            make files smaller without changing format:
+            <ul class="aboutFeatureList">
+              <li><strong>Quality slider:</strong> Drag from 100% down to 10% for JPG/WebP</li>
+              <li><strong>Largest side:</strong> Resize to 1920, 1280, 800 px, or keep original</li>
+              <li><strong>Note:</strong> PNG quality cannot be lowered — use resize instead</li>
+            </ul>
+          </p>
+        </div>
 
-      <section>
-        <h2>The team</h2>
-        <p>
-          FileSuit is a semester project for Applications of ICT, BSCS 16, NUST
-          SEECS.
-        </p>
-        <div class="table-wrap">
-          <table class="team">
-            <thead>
-              <tr>
-                <th>Member</th>
-                <th>Main work</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>[Member 1 name]</td>
-                <td>[What this member did]</td>
-              </tr>
-              <tr>
-                <td>[Member 2 name]</td>
-                <td>[What this member did]</td>
-              </tr>
-              <tr>
-                <td>[Member 3 name]</td>
-                <td>[What this member did]</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="aboutSection">
+          <h3 class="aboutSectionTitle">Step 4: Convert or Compress</h2>
+          <p class="aboutSectionText">
+            Click the "Convert Selected" or "Compress" button. A progress bar
+            will show the status as each photo is processed in your browser.
+          </p>
+        </div>
+
+        <div class="aboutSection">
+          <h3 class="aboutSectionTitle">Step 5: Download Results</h2>
+          <p class="aboutSectionText">
+            After processing, each photo appears with a preview and size:
+            <ul class="aboutFeatureList">
+              <li><strong>Single file:</strong> Click the "Download" button that replaces the Convert button</li>
+              <li><strong>Multiple files:</strong> Click "Download" on each card, or click "Download all as ZIP" to get everything in one file</li>
+            </ul>
+          </p>
+        </div>
+
+        <div class="aboutSection">
+          <h3 class="aboutSectionTitle">Step 6: Start Over</h2>
+          <p class="aboutSectionText">
+            Click "Clear All" to remove all photos and start a new batch.
+          </p>
+        </div>
+
+        <div class="aboutSection">
+          <h2 class="aboutSectionTitle">Important Reminders</h2>
+          <ul class="aboutFeatureList">
+            <li><strong>Max 25 MB</strong> per image</li>
+            <li><strong>HEIC photos</strong> (iPhone) are not supported yet</li>
+            <li><strong>Everything stays in your browser</strong> — nothing is uploaded</li>
+            <li><strong>PNG quality cannot be lowered</strong> — use resize or convert to JPG</li>
+            <li><strong>JPG removes transparency</strong> — transparent areas become white</li>
+          </ul>
         </div>
       </section>
     </main>
@@ -145,8 +322,8 @@
         <div class="footerSec1">
           <img src="assets/Logo.webp" class="footerLogo" alt="Logo" />
           <p>
-            Your photos are processed in your browser and are never
-            uploaded.Built for ICT semester project, NUST SEECS.
+            Your photos are processed in your browser So only you have access to
+            them. Built for ICT 1st Semester Project , NUST SEECS.
           </p>
         </div>
         <div class="footerSec2">
@@ -173,7 +350,6 @@
         </p>
       </div>
     </footer>
-
     <!-- Footer Ends Here -->
   </body>
 </html>
