@@ -288,7 +288,7 @@ FileSuit.queue = (function () {
     }
   });
 
-  // ---------- FAQ accordion (index.html only) ----------
+  // ---------- FAQ accordion ----------
   const faqQuestions = document.querySelectorAll('.faqQuestion');
   faqQuestions.forEach(function (btn) {
     btn.addEventListener('click', function () {
@@ -316,5 +316,4 @@ FileSuit.queue = (function () {
   });
 
   render();
-  return { addFiles: addFiles };
 })();

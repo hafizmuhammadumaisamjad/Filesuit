@@ -1,6 +1,4 @@
-// Module 2 + 3: Conversion
-// Redraws an image on a canvas and re-encodes it in another format.
-// Everything happens in the browser. Nothing is uploaded.
+
 
 window.FileSuit = window.FileSuit || {};
 
@@ -14,10 +12,7 @@ FileSuit.convert = (function () {
 
   const DEFAULT_QUALITY = 0.92;
 
-  // Converts one file.
-  // options.quality: 0 to 1, used for JPG and WebP (PNG ignores it).
-  // options.maxSide: longest side in pixels, 0 keeps the original size.
-  // Resolves with { blob, fellBack, width, height }.
+
   async function convert(file, type, options) {
     const opts = options || {};
     const quality = opts.quality === undefined ? DEFAULT_QUALITY : opts.quality;
