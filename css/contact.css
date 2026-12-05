@@ -1,0 +1,693 @@
+/* ===== Hero Section Starts ====== */
+.contactHero {
+  padding: 3.4rem 1.5rem;
+  background: radial-gradient(
+    circle at center,
+    #4a0f7d 0%,
+    var(--header-bg) 100%
+  );
+  color: #fff;
+  text-align: center;
+  border-radius: 0 0 10px 10px;
+  margin-bottom: 2rem;
+}
+
+.contactHeroContent {
+  max-width: 68rem;
+  margin: 0 auto;
+}
+
+.contactBubble {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  background: var(--button-bg);
+  border: 1px var(--accent);
+  border-radius: 999px;
+  color: white;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 0.775rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.contactBubble:hover {
+  transform: scale(1.03);
+  transition: tranform 0.1s ease-out;
+}
+.contactHero h1 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 2.75rem;
+  font-weight: 700;
+  margin: 1rem 0 1rem 1rem;
+  line-height: 1.15;
+}
+
+.contact-subtitle {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  line-height: 1.6;
+}
+/* ===== Hero Section Ends ====== */
+
+/* ===== Trust Section Starts ====== */
+.trustSection {
+  padding: 2rem 1.5rem;
+  background: var(--cream-background);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.trustSectionInner {
+  max-width: 68rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1.5rem;
+}
+
+.trustItem {
+  display: flex;
+  gap: 1rem;
+  padding: 1.25rem;
+  background: var(--white-bg);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.trustItem:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: 0 12px 24px rgba(123, 44, 191, 0.15);
+}
+
+.trustIcon {
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  background: #ede9fe;
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--button-bg);
+}
+
+.trustIcon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.trustText strong {
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 0.25rem;
+}
+
+.trustText p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--light-text);
+  line-height: 1.5;
+}
+/* ===== Trust Section Ends ====== */
+
+/* ===== Contact Section Starts ====== */
+.contactMain {
+  padding: 2rem 1.5rem;
+  border-bottom: 1px solid var(--border-light);
+}
+.contactHeading {
+  text-align: center;
+  font-size: 2rem;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: 600;
+  color: black;
+  margin: 1rem 0 1rem 1rem;
+}
+.contactInner {
+  max-width: 68rem;
+  margin: 1rem auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+/* Contact Form  */
+.contactForm {
+  background-color: white;
+  border: solid var(--border-light);
+  border-width: 1px 0px 0px 0px;
+  border-radius: 10px 10px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+
+.formHeader {
+  border: solid var(--border-light);
+  border-width: 0px 1px 0px 1px;
+  padding-left: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.formHeader h3 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--header-bg);
+  margin: 0;
+}
+
+.formHeader p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--light-text);
+  line-height: 1.5;
+}
+
+/* Form Group Enhancements */
+.form {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+  background: var(--white-bg);
+  border: solid var(--border-light);
+  border-width: 0px 1px 1px 1px;
+  border-radius: 0px 0px 10px 10px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 0;
+}
+
+.formGroup label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: black;
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.formGroup label .required {
+  color: rgb(192, 0, 0);
+  font-size: 0.875rem;
+}
+
+.formGroup select,
+.formGroup input[type="text"],
+.formGroup textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  background: #fff;
+  font: inherit;
+  font-size: 0.95rem;
+  color: black;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+  box-sizing: border-box;
+}
+
+.formGroup select:focus,
+.formGroup input[type="text"]:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: var(--border);
+}
+
+.formGroup textarea {
+  min-height: 12rem;
+  resize: vertical;
+  font-family: inherit;
+}
+.contactButton {
+  background-color: var(--button-bg);
+  outline: none;
+  border-radius: 10px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  border: 1px dashed var(--border);
+  padding: 0.875rem 1.5rem;
+  margin-top: 0.5rem;
+  cursor: pointer;
+}
+.contactButton:hover {
+  transform: scale(1.02);
+  transition: transform 0.25s ease-out;
+}
+/* Contact Information */
+.contactInfo {
+  background-color: white;
+  padding: 1.5rem 1.5rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.contactInfo:hover {
+  transform: scale(1.02);
+  transition: transform 0.3s ease-out;
+}
+.contactInfo h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--header-bg);
+  margin: 0 0 0.5rem;
+}
+
+.infoItem {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.infoIcon {
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  background: #ede9fe;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--button-bg);
+}
+
+.infoIcon svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.infoContent strong {
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+
+.infoContent p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.infoContent a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.infoContent a:hover {
+  text-decoration: underline;
+}
+
+.formNote {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.5;
+} /* ====== Form Section Section starts ======== */
+
+/* ====== Location Section starts ======== */
+.locationSection {
+  padding: 5rem 1.5rem;
+  background: white;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.locationInner {
+  max-width: 68rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.locationBadge {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1.3rem;
+  background: #ede9fe;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--button-bg);
+  font-size: 0.675rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.locationSection h2 {
+  font-size: 2.25rem;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: 600;
+  color: black;
+  margin: 0 0 1rem;
+}
+
+.locationSubtitle {
+  font-size: 1rem;
+  color: var(--light-text);
+  margin: 0 0 1.5rem;
+  line-height: 1.6;
+}
+
+.locationDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.detailItem {
+  display: flex;
+  gap: 0.875rem;
+  align-items: center;
+}
+
+.detailIcon {
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: #ede9fe;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--button-bg);
+}
+
+.detailIcon svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.detailItem strong {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  color: black;
+  margin-bottom: 0.25rem;
+}
+
+.detailItem p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--light-text);
+  line-height: 1.5;
+}
+
+.locationMap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mapContainer {
+  width: 100%;
+  max-width: 30rem;
+  height: 26rem;
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(62, 24, 143, 0.1);
+}
+/* ====== Location Section Ends ======== */
+
+/* ===== FAQ Section ===== */
+.faqSection {
+  padding: 4rem 1.5rem;
+  background: var(--cream-background);
+}
+
+.faqHeader {
+  text-align: center;
+  max-width: 68rem;
+  margin: 0 auto 3rem;
+}
+
+.faqHeader h2 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 2.55rem;
+  color: black;
+  font-weight: 700;
+  margin: 0 0 1rem;
+}
+
+.faqSubtitle {
+  font-size: 1.1rem;
+  color: var(--light-text);
+  margin: 0;
+}
+
+.faqGrid {
+  max-width: 68rem;
+  margin: 0 auto;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.faqItem {
+  background: var(--white-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.25s ease;
+}
+
+.faqItem:hover {
+  border-color: var(--accent);
+  transform: scale(1.05);
+  transition: 0.25s ease;
+}
+
+.faqQuestion {
+  width: 100%;
+  padding: 1.25rem 1.5rem;
+  background: transparent;
+  border: none;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 600;
+  color: black;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.faqQuestion:hover {
+  background: var(--white-bg);
+}
+
+.faqQuestion span:first-child {
+  flex: 1;
+}
+
+.faqToggle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--button-bg);
+  width: 1.5rem;
+  text-align: center;
+}
+
+.faqAnswer {
+  padding: 1rem 1.5rem 1.5rem;
+  border-top: 1px solid var(--button-bg);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.faqAnswer p {
+  margin: 0;
+  color: black;
+}
+/* ===== FAQ Section Ends ===== */
+
+/* =============== MEDIA QUERIES - TABLET (max-width: 48rem) ================================ */
+@media (max-width: 48rem) {
+  .contactInner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .contactHero {
+    padding: 2.5rem 1rem;
+  }
+
+  .contactHero h1 {
+    font-size: 2rem;
+  }
+  .locationInner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .locationMap {
+    order: -1;
+    overflow: hidden;
+  }
+
+  .mapContainer {
+    height: 22rem;
+    max-width: 100%;
+    overflow: hidden;
+  }
+  .faqHeader h2 {
+    font-size: 2rem;
+  }
+  .faqSection {
+    padding: 3rem 1rem;
+  }
+}
+
+/* ======================== MEDIA QUERIES - MOBILE (max-width: 40rem) ====================================== */
+@media (max-width: 40rem) {
+  .contactHero {
+    padding: 2rem 1rem;
+  }
+
+  .contactHero h1 {
+    font-size: 1.75rem;
+  }
+
+  .contactMain {
+    padding: 1.5rem 1rem;
+  }
+
+  .contactInfo h3 {
+    font-size: 1.25rem;
+  }
+
+  .formHeader h3 {
+    font-size: 1.25rem;
+  }
+  .locationSection {
+    padding: 1.5rem 1rem;
+    overflow: hidden;
+  }
+
+  .locationSection h2 {
+    font-size: 1.75rem;
+  }
+
+  .mapContainer {
+    height: 20rem;
+    overflow: hidden;
+  }
+}

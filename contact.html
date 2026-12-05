@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>File Suit - Free Image Converterat</title>
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/contact.css" />
     <link rel="icon" href="assets/favicon.webp" type="image/webp" />
   </head>
   <body data-mode="convert">
@@ -32,54 +33,405 @@
       </div>
     </header>
     <!-- Header Ends Here -->
+
     <main class="page">
-      <section class="intro">
-        <h1>Contact us</h1>
-        <p>Found a problem, have a question, or want a feature? Tell us.</p>
-      </section>
-
-      <section>
-        <h2>Email</h2>
-        <p><a id="email-link" href="#">Loading...</a></p>
-        <p class="fine">
-          If you report a problem, please tell us which browser and device you
-          used and what happened.
-        </p>
-      </section>
-
-      <section>
-        <h2>Send a message</h2>
-        <!-- TODO: replace the address below with your group's real email. It is the only place to change. -->
-        <form
-          id="contact-form"
-          class="form"
-          data-email="filesuit.team@example.com"
-        >
-          <div>
-            <label for="topic">Topic</label>
-            <select id="topic">
-              <option>Question</option>
-              <option>Problem report</option>
-              <option>Feature suggestion</option>
-            </select>
-          </div>
-          <div>
-            <label for="name">Your name (optional)</label>
-            <input id="name" type="text" autocomplete="name" />
-          </div>
-          <div>
-            <label for="message">Message</label>
-            <textarea id="message" required></textarea>
-          </div>
-          <div>
-            <button class="btn" type="submit">Write email</button>
-          </div>
-          <p class="fine">
-            This opens your own email app with the message filled in. FileSuit
-            does not store what you write.
+      <!-- Hero Section Starts -->
+      <section class="contactHero">
+        <div class="contactHeroContent">
+          <span class="contactBubble">Get in Touch</span>
+          <h1>Contact Us</h1>
+          <p class="contact-subtitle">
+            Found a problem, have a question, or want a feature? We're here to
+            help. Your message goes straight to our inbox — no forms are stored
+            on our servers.
           </p>
-        </form>
+        </div>
       </section>
+      <!-- Hero Section Ends -->
+
+      <!-- Trust Section Starts -->
+      <section class="trustSection">
+        <div class="trustSectionInner">
+          <div class="trustItem">
+            <div class="trustIcon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <div class="trustText">
+              <strong>Secure & Private</strong>
+              <p>
+                Your messages are not stored. We only forward them to email.
+              </p>
+            </div>
+          </div>
+          <div class="trustItem">
+            <div class="trustIcon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <div class="trustText">
+              <strong>24/7 Support</strong>
+              <p>Reach out anytime. We respond as soon as possible.</p>
+            </div>
+          </div>
+          <div class="trustItem">
+            <div class="trustIcon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                ></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div class="trustText">
+              <strong>Fast Response</strong>
+              <p>We aim to reply within 24 hours on weekdays.</p>
+            </div>
+          </div>
+          <div class="trustItem">
+            <div class="trustIcon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="8.5" cy="7" r="4.25"></circle>
+                <line x1="18" y1="8" x2="23" y2="13"></line>
+                <line x1="23" y1="8" x2="18" y2="13"></line>
+              </svg>
+            </div>
+            <div class="trustText">
+              <strong>Completely Free</strong>
+              <p>No hidden charges. Contacting us costs nothing.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Trust Section Ends -->
+
+      <!-- Contact Section Starts -->
+      <section class="contactMain">
+        <h3 class="contactHeading">Having Problem ?</h3>
+        <div class="contactInner">
+          <!-- Contact Form -->
+          <div class="contactForm">
+            <div class="formHeader">
+              <h3>Send Us a Message</h3>
+              <p>Fill in the details below and send to us via Email.</p>
+            </div>
+            <form
+              id="contact-form"
+              class="form contactForm"
+              data-email="business@umaisamjad.com"
+            >
+              <div class="formGroup">
+                <label for="topic">Topic <span class="required">*</span></label>
+                <select id="topic" required>
+                  <option value="">Select a topic</option>
+                  <option>Question</option>
+                  <option>Problem report</option>
+                  <option>Feature suggestion</option>
+                </select>
+              </div>
+              <div class="formGroup">
+                <label for="name"
+                  >Your Name <span class="required">*</span></label
+                >
+                <input
+                  required
+                  id="name"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="John Doe"
+                />
+              </div>
+              <div class="formGroup">
+                <label for="message"
+                  >Message <span class="required">*</span></label
+                >
+                <textarea
+                  id="message"
+                  required
+                  placeholder="Tell us what's on your mind..."
+                ></textarea>
+              </div>
+              <button class="contactButton" type="submit">Send Email</button>
+            </form>
+          </div>
+          <!-- Contact Information -->
+          <div class="contactInfo">
+            <h3>Reach Us</h3>
+            <div class="infoItem">
+              <div class="infoIcon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                  ></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="infoContent">
+                <strong>Email</strong>
+                <p><a id="email-link" href="#">Loading...</a></p>
+              </div>
+            </div>
+            <div class="infoItem">
+              <div class="infoIcon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="5" r="1"></circle>
+                  <path
+                    d="M1 21h22a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1h-2.51a1 1 0 0 0-.9-.56L9.9 5.61a1 1 0 0 0-1.8 0L2.5 15.44a1 1 0 0 0-.9.56V20a1 1 0 0 0 1 1z"
+                  ></path>
+                </svg>
+              </div>
+              <div class="infoContent">
+                <strong>Response Time</strong>
+                <p>Usually within 24 hours on business days</p>
+              </div>
+            </div>
+            <div class="infoItem">
+              <div class="infoIcon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </div>
+              <div class="infoContent">
+                <strong>Project</strong>
+                <p>ICT Semester Project, NUST SEECS</p>
+              </div>
+            </div>
+            <p class="formNote">
+              If you report a problem, please tell us which browser and device
+              you used and what happened.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- Contact Section Ends -->
+
+      <!-- Location Section Start -->
+      <section class="locationSection">
+        <div class="locationInner">
+          <div class="locationInfo">
+            <div class="locationBadge">Visit Us</div>
+            <h2>Want to Visit us ?</h2>
+            <p class="locationSubtitle">
+              We're based at NUST SEECS. Drop by during office hours or send us
+              a message anytime.
+            </p>
+            <div class="locationDetails">
+              <div class="detailItem">
+                <div class="detailIcon">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M21 10c0 7-3 9-3 9h-6s-3-2-3-9 -3-9-3-9 3-9 3-9c7 0 9 9 9 9z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <strong>University</strong>
+                  <p>NUST SEECS, H-12 Islamabad, Pakistan</p>
+                </div>
+              </div>
+              <div class="detailItem">
+                <div class="detailIcon">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="5" r="1"></circle>
+                    <path
+                      d="M1 21h22a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1h-2.51a1 1 0 0 0-.9-.56L9.9 5.61a1 1 0 0 0-1.8 0L2.5 15.44a1 1 0 0 0-.9.56V20a1 1 0 0 0 1 1z"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Office Hours</strong>
+                  <p>Mon–Fri: 9:00 AM – 5:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="locationMap">
+            <div class="mapContainer">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3321.5764555963287!2d72.98771647549803!3d33.64222237331405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38df972812b99c3b%3A0xef60183cceeb48c5!2sSEECS%20UG%20Block!5e0!3m2!1sen!2s!4v1796467642960!5m2!1sen!2s"
+                width="600"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Location Section Start -->
+
+      <!-- FAQ Section Starts Here-->
+
+      <section class="faqSection" id="faq">
+        <!-- <Faq Header -->
+
+        <div class="faqHeader">
+          <h2>Frequently Asked Questions</h2>
+          <p class="faqSubtitle">Everything you need to know about FileSuit</p>
+        </div>
+
+        <!-- Faq Body  -->
+        <div class="faqGrid">
+          <div class="faqItem">
+            <button class="faqQuestion" aria-expanded="false">
+              <span>Is FileSuit really free?</span>
+              <span class="faqToggle">+</span>
+            </button>
+            <div class="faqAnswer" hidden>
+              <p>
+                Yes. FileSuit is 100% free to use. There are no hidden charges,
+                no subscriptions, and no watermarks on your images.
+              </p>
+            </div>
+          </div>
+          <div class="faqItem">
+            <button class="faqQuestion" aria-expanded="false">
+              <span>Do my photos get uploaded to a server?</span>
+              <span class="faqToggle">+</span>
+            </button>
+            <div class="faqAnswer" hidden>
+              <p>
+                No. Everything happens entirely in your web browser. Your images
+                never leave your device, so they stay private and secure.
+              </p>
+            </div>
+          </div>
+          <div class="faqItem">
+            <button class="faqQuestion" aria-expanded="false">
+              <span>Which formats are supported?</span>
+              <span class="faqToggle">+</span>
+            </button>
+            <div class="faqAnswer" hidden>
+              <p>
+                FileSuit supports JPG, PNG, and WebP. You can convert between
+                any of these formats, and compress JPG and WebP images by
+                lowering quality or reducing dimensions.
+              </p>
+            </div>
+          </div>
+          <div class="faqItem">
+            <button class="faqQuestion" aria-expanded="false">
+              <span>Is there a file size limit?</span>
+              <span class="faqToggle">+</span>
+            </button>
+            <div class="faqAnswer" hidden>
+              <p>
+                Each image can be up to 25 MB. You can add and convert as many
+                photos as you like, and download them individually or together
+                as a ZIP file.
+              </p>
+            </div>
+          </div>
+          <div class="faqItem">
+            <button class="faqQuestion" aria-expanded="false">
+              <span>Can I convert HEIC photos from iPhone?</span>
+              <span class="faqToggle">+</span>
+            </button>
+            <div class="faqAnswer" hidden>
+              <p>
+                Not yet. HEIC images from iPhones are not supported at the
+                moment. Please convert them to JPG, PNG, or WebP first using
+                another tool.
+              </p>
+            </div>
+          </div>
+          <div class="faqItem">
+            <button class="faqQuestion" aria-expanded="false">
+              <span>Do I need to create an account?</span>
+              <span class="faqToggle">+</span>
+            </button>
+            <div class="faqAnswer" hidden>
+              <p>
+                No account is needed. Just open the page, pick your photos, and
+                start converting. No signup, no login, no email required.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Faq Section Ends Here -->
     </main>
 
     <!-- Footer Starts Here -->
@@ -88,8 +440,8 @@
         <div class="footerSec1">
           <img src="assets/Logo.webp" class="footerLogo" alt="Logo" />
           <p>
-            Your photos are processed in your browser and are never
-            uploaded.Built for ICT semester project, NUST SEECS.
+            Your photos are processed in your browser So only you have access to
+            them. Built for ICT 1st Semester Project , NUST SEECS.
           </p>
         </div>
         <div class="footerSec2">
