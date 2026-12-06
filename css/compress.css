@@ -1,0 +1,732 @@
+/* ===================== HERO Section Starts ===================== */
+*{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.heroSection {
+  padding: 3rem 0;
+  background-color: white;
+  color: var(--header-bg);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.heroInner {
+  display: grid;
+  border-radius: 10px;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 2.5rem 2.5rem;
+  border: 2px dashed var(--border);
+  border-radius: 20px;
+}
+.heroBubble {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.3rem 0.9rem;
+  background: var(--button-bg);
+  color: white;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.heroTitle {
+  margin: 0.5rem 0 1rem ;
+  font-weight: 700;
+}
+.heroTitle span {
+  display: block;
+  color: var(--button-bg);
+}
+.heroSub {
+  max-width: 32rem;
+  margin: 0 0 1.5rem;
+  font-size: 1rem;
+  color: black;
+}
+.heroPoints {
+  display: grid;
+  gap: 1rem;
+  margin: 0 0 1.75rem;
+  padding: 0;
+  list-style: none;
+}
+.heroPoints li {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-weight: 600;
+  color: var(--header-bg);
+}
+.heroPoints li::before {
+  content: "\2713";
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background: var(--button-bg);
+  color: white;
+  font-size: 0.8rem;
+}
+
+/* Before / after example */
+.heroExample {
+  max-width: 28rem;
+  padding: 1rem 1.1rem;
+  background: var(--white-bg);
+  border: 2px solid var(--button-bg);
+  border-radius: 14px;
+}
+.heroExampleLabel {
+  margin: 0 0 0.6rem;
+  color: black;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.heroExampleRow {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr 4.5rem;
+  gap: 0.6rem;
+  align-items: center;
+  font-size: 0.9rem;
+  color: var(--header-bg);
+}
+.heroExampleRow + .heroExampleRow {
+  margin-top: 0.5rem;
+}
+.cmp-demo-row b {
+  text-align: right;
+}
+.heroBar {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--progress-bg);
+}
+.heroBar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+}
+.heroBar span {
+  width: 100%;
+  background: var(--header-bg);
+}
+.heroBarAfter span {
+  width: 18%;
+  background: var(--button-bg);
+}
+
+
+.heroDrop {
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  background: radial-gradient(
+    circle at center,
+    #4a0f7d 0%,
+    var(--header-bg) 100%
+  );
+  color: var(--white-bg);
+  border: 3px dashed var(--button-bg);
+  border-radius: 22px;
+  box-shadow: 0 18px 40px rgba(60, 9, 108, 0.3);
+}
+.heroDrop.over {
+  background: var(--header-bg);
+  border-color: var(--white-bg);
+}
+.heroDrop:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 4px var(--white-bg),
+    0 0 0 7px var(--button-bg);
+}
+.heroSelect {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.95rem 2.2rem;
+  background: var(--button-bg);
+  color: var(--white-bg);
+  border-radius: 999px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.heroSelect:hover {
+  background: var(--white-bg);
+  color: var(--button-bg);
+  border: 1px dashed var(--button-bg);
+  border-radius: 999px;
+}
+.heroSelect svg {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+.heroDropSub {
+  margin: 1rem 0 0.3rem;
+  color: var(--white-bg);
+  font-weight: 600;
+}
+.heroMeta {
+  margin: 0;
+  color: var(--white-bg);
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Tablets and phones: stack the two columns */
+@media (max-width: 52rem) {
+  .heroInner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+@media (max-width: 40rem) {
+  .heroSection {
+    padding: 2.25rem 0;
+  }
+  .heroTitle {
+    font-size: 2.2rem;
+  }
+  .heroSub {
+    font-size: 1rem;
+  }
+  .heroDrop {
+    padding: 2rem 1rem;
+  }
+  .heroSelect {
+    padding: 0.85rem 1.6rem;
+    font-size: 1.1rem;
+  }
+}
+/* ===================== HERO Section Ends ===================== */
+
+/* ===================== Result Queue Section Start ===================== */
+.resultQueue {
+  margin-top: 1rem;
+  padding: 3rem 1.5rem;
+  background: var(--cream-background);
+  color: black;
+}
+.resultQueue *,
+.resultQueue *::before,
+.resultQueue *::after {
+  box-sizing: border-box;
+}
+.resultQueue [hidden] {
+  display: none !important;
+}
+.resultQueueInner {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+.resultQueuePanel {
+  padding: 1.75rem;
+  background: white;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(159, 90, 219, 0.12);
+}
+
+.panelHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+}
+.panelTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0;
+  color: black;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+.imageCount {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2rem;
+  height: 2rem;
+  padding: 0 0.6rem;
+  border-radius: 999px;
+  background: var(--button-bg);
+  color: var(--white-bg);
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.resultFormats {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+.formatArrow {
+  padding-bottom: 0.65rem;
+  color: var(--header-bg);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.formatBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 8.5rem;
+  padding: 0.5rem 0.85rem;
+  border: 2px solid var(--button-bg);
+  border-radius: 12px;
+}
+.formatBox-label {
+  color: var(--header-bg);
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.formatBox-value {
+  font-weight: 600;
+}
+.formatSelect {
+  width: 100%;
+  min-width: 0;
+  padding: 0.55rem 0.7rem;
+  background: #fdfaff;
+  border-radius: 12px;
+  accent-color: var(--border);
+  font:
+    600 1rem system-ui,
+    sans-serif;
+  cursor: pointer;
+}
+.formatBox .formatSelect {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+.formatBox .formatSelect:focus-visible {
+  outline: 0;
+}
+.formatSelect:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+select:focus-visible{
+  outline: none;
+}
+.resultRange {
+ width: 100%;
+  min-width: 0;
+  padding: 0.55rem 0.7rem;
+  background: #fdfaff;
+  border-radius: 12px;
+  accent-color: var(--border);
+  font:
+    600 1rem system-ui,
+    sans-serif;
+  cursor: pointer;
+}
+.resultRange:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+/* Messages */
+.resultNotice {
+  margin: 1rem 0 0;
+  padding: 0.7rem 1rem;
+  background: #fff;
+  border: 2px solid rgb(156, 0, 0);
+  border-radius: 12px;
+  color: rgb(187, 0, 0);
+  font-size: 0.9rem;
+}
+.resultNotice-line {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.resultProgress {
+  margin-top: 1.25rem;
+}
+.resultProgress-title {
+  margin: 0;
+  color: var(--border);
+  font-weight: 700;
+}
+.resultProgress-file {
+  margin: 0.2rem 0 0.6rem;
+  color: var(--light-text);
+  overflow-wrap: anywhere;
+}
+.progressBar {
+  height: 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--progress-bg);
+}
+.progressFill {
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--button-bg), var(--accent));
+  transition: width 0.35s ease;
+}
+
+.Resultgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1.25rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.resultItem,
+.resultCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: var(--white-bg);
+  border: 2px solid var(--light-accent);
+  border-radius: 16px;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.resultItem:hover,
+.resultCard:hover {
+  transform: translateY(-4px);
+  border-color: var(--button-bg);
+}
+.resultCard.resultCardError {
+  border-color: rgb(156, 0, 0);
+}
+.Resulthumb {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 12rem;
+  overflow: hidden;
+  background: var(--progress-bg);
+  border-radius: 12px;
+}
+.Resulthumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.resultBadge {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.6rem;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background: var(--button-bg);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.resultRemove {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  width: 2rem;
+  height: 2rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--button-bg);
+  color: #fff;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  display: grid;
+  place-items: center;
+}
+.resultItem:hover .resultRemove,
+.resultItem:focus-within .resultRemove {
+  opacity: 1;
+}
+.resultRemove:hover {
+  background: var(--white-bg);
+  color: var(--border);
+  border: 1px solid var(--border);
+}
+.resultRemove:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+@media (hover: none) {
+  .resultRemove {
+    opacity: 1;
+  }
+}
+.resultName,
+.resultCard h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.resultSize {
+  margin: 0;
+  color: var(--light-text);
+}
+.resultError {
+  margin: 0;
+  color: rgb(156, 0, 0);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.resultActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-top: 1.75rem;
+}
+.resultButton {
+  flex: 0 0 14rem;
+  padding: 0.85rem 1rem;
+  border: 2px solid var(--button-bg);
+  border-radius: 12px;
+  font:
+    700 1rem system-ui,
+    sans-serif;
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+.resultButtonPrimary {
+  background: var(--button-bg);
+  color: var(--white-bg);
+}
+.resultButtonPrimary:hover:not(:disabled) {
+  background: var(--button-bg);
+  border-color: var(--button-bg);
+  color: #fff;
+}
+.resultButtonSecondary {
+  background: #fff;
+  color: var(--button-bg);
+}
+.resultButtonSecondary:hover:not(:disabled) {
+  background: var(--border);
+  color: white;
+  border-color: var(--button-bg);
+}
+.resultButton-small {
+  flex: none;
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  font-size: 0.9rem;
+}
+.resultButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.resultButton:focus-visible {
+  outline: 3px solid var(--border);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resultItem,
+  .resultCard,
+  .progressFill,
+  .resultRemove,
+  .resultButton {
+    transition: none;
+  }
+  .resultItem:hover,
+  .resultCard:hover {
+    transform: none;
+  }
+}
+/* ===================== Result Queue Section Ends ===================== */
+
+/* ===================== How Compression Works Section Starts ===================== */
+.howSection {
+  padding: 4rem 1.5rem;
+  background: var(--cream-background);
+}
+
+.howSection h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 2rem;
+}
+
+.howContainer {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.howHeader {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.howHeader h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 1rem;
+}
+
+.howSubtitle {
+  font-size: 1rem;
+  color: var(--light-text);
+  max-width: 56rem;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.howSteps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 3rem;
+}
+
+.howStep {
+  display: flex;
+  gap: 1rem;
+  background: var(--button-bg);
+  border: 1px solid var(--accent);
+  border-radius: 16px;
+  padding: 1.75rem;
+  transition: transform 0.3s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.howStep:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+  box-shadow: 0 12px 28px rgba(123, 44, 191, 0.14);
+}
+
+.howStepNumber {
+  width: 3rem;
+  height: 3rem;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-bottom: 1rem;
+}
+
+.howStepContent h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--white-bg);
+}
+
+.howStepContent p {
+  text-align: justify;
+  margin: 0;
+  color: var(--white-bg);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+/* Tablet */
+@media (max-width: 48rem) {
+  .howSection {
+    padding: 3rem 1rem;
+  }
+  .howSteps {
+    gap: 1.5rem;
+  }
+  .howStep {
+    padding: 1.5rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 40rem) {
+  .howSection {
+    padding: 2rem 1rem;
+  }
+  .howSection h2{
+    font-size: 2rem;
+  }
+  .howSection p{
+    font-size: 0.9rem;
+  }
+  .howStep {
+    padding: 1.5rem 1rem;
+  }
+  .howStepContent h3 {
+    font-size: 1rem;
+  }
+  .howStepContent p {
+    font-size: 0.875rem;
+  }
+}
+/* ===================== How Compression Works Section Ends ===================== */
+
+/* ===================== Estimated File Size Display Starts ===================== */
+.est-size {
+ display: none;
+}
+
