@@ -70,7 +70,7 @@ No build step, no dependencies to install, and no server.
 
 ```bash
 git clone https://github.com/hafizmuhammadumaisamjad/Filesuit.git
-cd YOUR-REPO
+cd Filesuit
 ```
 
 Then either double-click `index.html`, or serve the folder:
