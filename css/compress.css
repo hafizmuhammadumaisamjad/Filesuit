@@ -97,6 +97,7 @@
   font-size: 0.9rem;
   color: var(--header-bg);
 }
+/* Direct Sibling Targeted */
 .heroExampleRow + .heroExampleRow {
   margin-top: 0.5rem;
 }
@@ -181,7 +182,7 @@
   opacity: 0.9;
 }
 
-/* Tablets and phones: stack the two columns */
+/* stack the two columns */
 @media (max-width: 52rem) {
   .heroInner {
     grid-template-columns: 1fr;

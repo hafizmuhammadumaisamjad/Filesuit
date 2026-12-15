@@ -1,6 +1,5 @@
 // Module 3: Compression
-// Small helpers that decide how much to shrink an image.
-// Two things make a file smaller: lower quality (JPG and WebP only) and fewer pixels (resize).
+// Small helpers that decide how much to shrink an image. Propotionally so no strech or squash
 
 window.FileSuit = window.FileSuit || {};
 

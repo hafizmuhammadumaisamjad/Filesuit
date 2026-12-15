@@ -45,7 +45,7 @@ FileSuit.output = (function () {
     }
     const zip = new JSZip();
     items.forEach(function (item) { zip.file(item.name, item.blob); });
-    // STORE means "no extra compression": images are already compressed, so this is faster.
+    // STORE means no extra compression images are already compressed, so this is faster.
     const zipBlob = await zip.generateAsync({ type: 'blob', compression: 'STORE' });
     downloadBlob(zipBlob, zipName);
   }

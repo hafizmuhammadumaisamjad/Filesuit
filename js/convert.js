@@ -3,7 +3,7 @@
 window.FileSuit = window.FileSuit || {};
 
 FileSuit.convert = (function () {
-  // The formats we offer, and the MIME type the browser needs for each.
+  // The formats we convert, and the MIME type the browser needs for each.
   const TYPES = {
     jpg: 'image/jpeg',
     png: 'image/png',
