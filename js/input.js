@@ -1,11 +1,9 @@
-// Module 1: Input
-// Gets files from the file picker or drag-and-drop, checks them,
-// and reads their dimensions. It does not convert anything yet.
+// Gets files from the file picker validate if they are according to requirement
 
-window.FileSuit = window.FileSuit || {};
+window.FileSuit = window.FileSuit || {}; // Creating Specific namespace
 
 FileSuit.input = (function () {
-  const MAX_MB = 25;
+  const MAX_MB = 25; //Max File size
 
   // Returns an error message if the file is not acceptable, or null if it is fine.
   function check(file) {
@@ -14,7 +12,7 @@ FileSuit.input = (function () {
     return null;
   }
 
-  // Resolves with { width, height } or rejects if the browser cannot read the image.
+  // Resolves with { width, height } or rejects if the browser cannot read the image. To validate if the browser can decode the image.
   function readDimensions(file) {
     return new Promise(function (resolve, reject) {
       const url = URL.createObjectURL(file);

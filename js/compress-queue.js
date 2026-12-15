@@ -1,7 +1,4 @@
 // compress-queue.js: the "Photo Queue" section on the Compress page.
-// Needs (already in your project): lib/jszip.min.js, js/input.js, js/compress.js, js/convert.js, js/output.js.
-// Everything runs in the browser. Nothing is uploaded.
-
 (function () {
   "use strict";
   console.log("[compress-queue] module loading...");
